@@ -48,7 +48,7 @@ All tools were developed in the [Guda Lab](https://github.com/GudaLab) under the
 ## Editorial roles
 
 - **Review Editor**, *Frontiers in Bioinformatics* (Single Cell Bioinformatics), *Frontiers in Genetics* (Computational Genomics) and *Frontiers in Microbiology* (Infectious Agents and Disease)
-- **Guest Editor**, *Epigenomes* special issue [Single-Cell and Spatial Epigenomics: Methods and Applications](https://www.mdpi.com/journal/epigenomes/special_issues/C798X28MH5)
+- **Guest Editor**, *Epigenomes* special issues [Next-Generation Computational Epigenomics: Methods, Artificial Intelligence, and Multi-Omics Applications](https://www.mdpi.com/journal/epigenomes/special_issues/3ST42RYGK6) and [Single-Cell and Spatial Epigenomics: Methods and Applications](https://www.mdpi.com/journal/epigenomes/special_issues/C798X28MH5)
 - **Guest Editor**, *Biomedicines* special issues [Advances in Genomics and Bioinformatics of Human Disease](https://www.mdpi.com/journal/biomedicines/special_issues/Y1E2F498DR) and [Metabolic Construction of Gut Microbes](https://www.mdpi.com/journal/biomedicines/special_issues/12T31Y7645)
 - **Editor**, [*Genome Biology & Molecular Genetics*](https://www.medsciencegroup.com/gbmg/about/editorialTeam) and [*IgMin Research – STEM*](https://www.igminresearch.com/members/sankarasubramanian-jagadesan) (Genomics)
 
